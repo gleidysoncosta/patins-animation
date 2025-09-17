@@ -1,0 +1,183 @@
+@media (max-width: 50rem) { /* 800px */
+  /* Header */
+  header.top {
+    padding: 1.25rem 1.5rem;
+  }
+
+  /* Hero */
+  section.hero {
+    flex-direction: column-reverse;
+    gap: 3rem;
+    padding: 2.5rem 1.5rem;
+    text-align: center;
+  }
+
+  section.hero h1 {
+    max-width: 100%;
+    font-size: 2rem;
+  }
+
+  section.hero h1 div {
+    height: 2.5rem; /* Ajustado para a nova altura da linha (2rem * 1.25) */
+    margin-inline: auto; 
+  }
+
+  section.hero h1 span {
+    animation-name: slideUpMobile;
+  }
+
+  section.hero .buttons {
+    flex-direction: column;
+    align-items: center;
+    gap: 1.5rem;
+    margin-top: 2rem;
+  }
+
+  section.hero > div:nth-child(2) {
+    max-width: 22rem;
+    height: 22rem;
+    margin-inline: auto;
+  }
+
+  section.hero img[src*="patins"] {
+    width: 85%;
+    top: 7.5%;
+    left: 0%;
+    animation-delay: 200ms; /* Mantém o delay original da animação */
+  }
+
+  section.hero img[src*="stars-1"] {
+    max-width: 3.5rem;
+    top: 20%;
+    left: 0%;
+    z-index: 2;
+  }
+
+  section.hero img[src*="stars-2"] {
+    max-width: 1.5rem;
+    bottom: 20%;
+    right: 0%;
+    z-index: 2; /* Garante que fique atrás do patins */
+  }
+
+  /* Gallery */
+  section.gallery {
+    padding: 2.5rem 1.5rem;
+
+    & h2 {
+      font-size: 1.5rem;
+    }
+
+    & span {
+      font-size: .75rem;
+    }
+  }
+
+  section.gallery .content {
+    grid-template-columns: 1fr;
+    grid-template-areas:
+      "A"
+      "B"
+      "C"
+      "D";
+    gap: 1.5rem;
+  }
+
+  section.gallery figure > img {
+    height: 18rem;
+  }
+
+  /* Footer */
+  footer {
+    flex-direction: column;
+    gap: 2rem;
+    padding: 4rem 1.5rem;
+    align-items: flex-start;
+  }
+
+  footer nav {
+    flex-direction: column;
+    gap: 1.5rem;
+    text-align: left;
+  }
+
+  .social-links {
+    width: 100%;
+    justify-content: start;
+    margin-left: -.60rem;
+  }
+}
+
+@keyframes slideUpMobile {
+  /* radical in */
+  0%,
+  22% {
+    transform: translateY(0);
+  }
+
+  /* divertida in */
+  23% {
+    transform: translateY(calc(-2.5rem - 15px));
+  }
+
+  25% {
+    transform: translateY(calc(-2.5rem + 10px));
+  }
+
+  27% {
+    transform: translateY(calc(-2.5rem - 5px));
+  }
+
+  29% {
+    transform: translateY(calc(-2.5rem + 5px));
+  }
+
+  /* divertida static */
+  33%,
+  55% {
+    transform: translateY(-2.5rem);
+  }
+  /* saudável in */
+  56% {
+    transform: translateY(calc(-5rem - 15px));
+  }
+
+  58% {
+    transform: translateY(calc(-5rem + 10px));
+  }
+
+  60% {
+    transform: translateY(calc(-5rem - 5px));
+  }
+
+  62% {
+    transform: translateY(calc(-5rem + 5px));
+  }
+
+  /* saudável static */
+  66%,
+  88% {
+    transform: translateY(-5rem);
+  }
+
+  /* radical in */
+  89% {
+    transform: translateY(calc(-7.5rem - 15px));
+  }
+
+  91% {
+    transform: translateY(calc(-7.5rem + 10px));
+  }
+
+  93% {
+    transform: translateY(calc(-7.5rem - 5px));
+  }
+
+  95% {
+    transform: translateY(calc(-7.5rem + 5px));
+  }
+
+  100% {
+    transform: translateY(-7.5rem);
+  }
+}
